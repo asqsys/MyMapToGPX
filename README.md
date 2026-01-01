@@ -1,4 +1,4 @@
-# MyMapToGPX
+# MyMapToGPX - For Moto Adventure
 ## README
 
 ### Projet : Conversion de fichiers Google My Map en GPX
